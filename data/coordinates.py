@@ -1,0 +1,18 @@
+LOCATIONS = [
+    "Sinop İl Milli Eğitim Müdürlüğü, Sinop",
+    "Sinop Fen Lisesi, Sinop",
+    "Sinop Atatürk Anadolu Lisesi, Sinop",
+    "Sinop Anadolu İmam Hatip Lisesi, Sinop",
+    "Gerze Şehit Nurullah Saraç Anadolu Lisesi, Gerze, Sinop",
+    "Gerze Haşim ve Zehra Tarı Ortaokulu, Gerze, Sinop",
+    "Boyabat Türk Telekom Fen Lisesi, Boyabat, Sinop",
+    "Boyabat Şehit Ersoy Gürsu Anadolu Lisesi, Boyabat, Sinop",
+    "Ayancık Atatürk Anadolu Lisesi, Ayancık, Sinop",
+    "Ayancık Mesleki ve Teknik Anadolu Lisesi, Ayancık, Sinop",
+    "Türkeli Anadolu Lisesi, Türkeli, Sinop",
+    "Türkeli Cumhuriyet Ortaokulu, Türkeli, Sinop",
+    "Durağan Şehit Kadirler Anadolu Lisesi, Durağan, Sinop",
+    "Erfelek Şehit Özkan Çelikkaya Çok Programlı Anadolu Lisesi, Erfelek, Sinop",
+    "Dikmen Can Kardeşler İlkokulu, Dikmen, Sinop",
+    "Saraydüzü Mehmet Akif Ersoy Anadolu Lisesi, Saraydüzü, Sinop",
+]
